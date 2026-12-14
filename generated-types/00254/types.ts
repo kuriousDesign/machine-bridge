@@ -5,7 +5,7 @@
 export const machineTypeSource = {
     "controllerName": "CODESYS Control for Linux SL",
     "endpoint": "opc.tcp://127.0.0.1:4840",
-    "generatedAt": "2026-11-03T16:42:52.597Z",
+    "generatedAt": "2026-12-14T15:04:36.576Z",
     "rootNodeId": "ns=4;s=|var|CODESYS Control for Linux SL.Application.Machine_00254",
     "rootTag": "Machine_00254"
 } as const;
@@ -1806,6 +1806,7 @@ export enum RobMethods {
     UPDATE_SLACK_CONTROLLER = 1,
     SET_EXTRUDER_PRIMED_STATUS = 2,
     LOAD_FACTORY_GRIPPER_CALIBRATION = 3,
+    UPDATE_SYRINGE_SPEED = 4,
 }
 export enum RobProcesses {
     NONE = 0,
@@ -1831,12 +1832,12 @@ export enum RobTasks {
     PRIME_EXTRUDER = 12,
 }
 export interface RobMeta {
-    lineDoses_mlPerMeter: Array<number>;
     methods: RobMethods;
     processes: RobProcesses;
     robotSpeedAtLineEnd: Array<number>;
     slackControllerParams: Array<number>;
     slackControllers: SlackControllers;
+    syringeSpeeds: Array<number>;
     tasks: RobTasks;
     useSlackController: boolean;
 }
@@ -1880,6 +1881,7 @@ export interface RobSts {
     actualZone: RobZones;
     autoRecoveryNeeded: boolean;
     autoRecoveryOk: boolean;
+    avgModulatedRobotSpeed: number;
     extruderIsEmpty: boolean;
     extruderIsPrimed: boolean;
     extruderRemainingMaterial_PERC: number;
@@ -1889,6 +1891,7 @@ export interface RobSts {
     lastLineDosage_mlPerMeter: number;
     lineIsActive: boolean;
     modulatedRobotSpeed_mmPerSec: number;
+    modulatedSyringeSpeed_mmPerSec: number;
     nominalRobotSpeed_mmPerSec: number;
     numRobotLines: number;
     slackAngleDerivativeIsStable: boolean;
@@ -1904,6 +1907,8 @@ export interface RobSts {
     targetWaypoint: RobWaypoints;
 }
 export interface ScreenerCfg {
+    bleedingTorqueThreshold_PERC: number;
+    bleedingTorqueThresholdDurationMs: number;
     pistonBleedSpeed_inPerSec: number;
     pistonTransferSpeed_inPerSec: number;
 }

@@ -12650,161 +12650,6 @@ export const machineTags: MachineTagNode = {
         RobMeta: {
             tag: "Machine_00254.RobMeta",
             children: {
-                LineDoses_mLPerMeter: {
-                    tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter",
-                    items: [
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[0]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[1]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[10]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[11]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[12]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[13]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[14]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[15]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[16]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[17]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[18]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[19]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[2]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[20]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[21]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[22]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[23]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[24]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[25]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[26]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[27]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[28]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[29]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[3]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[30]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[31]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[32]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[33]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[34]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[35]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[36]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[37]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[38]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[39]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[4]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[40]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[41]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[42]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[43]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[44]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[45]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[46]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[47]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[48]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[49]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[5]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[6]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[7]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[8]",
-                        },
-                        {
-                            tag: "Machine_00254.RobMeta.LineDoses_mLPerMeter[9]",
-                        },
-                    ] as const,
-                },
                 Methods: {
                     tag: "Machine_00254.RobMeta.Methods",
                 },
@@ -13004,6 +12849,161 @@ export const machineTags: MachineTagNode = {
                 SlackControllers: {
                     tag: "Machine_00254.RobMeta.SlackControllers",
                 },
+                SyringeSpeeds: {
+                    tag: "Machine_00254.RobMeta.SyringeSpeeds",
+                    items: [
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[0]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[1]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[10]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[11]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[12]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[13]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[14]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[15]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[16]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[17]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[18]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[19]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[2]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[20]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[21]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[22]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[23]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[24]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[25]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[26]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[27]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[28]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[29]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[3]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[30]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[31]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[32]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[33]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[34]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[35]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[36]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[37]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[38]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[39]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[4]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[40]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[41]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[42]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[43]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[44]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[45]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[46]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[47]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[48]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[49]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[5]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[6]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[7]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[8]",
+                        },
+                        {
+                            tag: "Machine_00254.RobMeta.SyringeSpeeds[9]",
+                        },
+                    ] as const,
+                },
                 Tasks: {
                     tag: "Machine_00254.RobMeta.Tasks",
                 },
@@ -13077,6 +13077,9 @@ export const machineTags: MachineTagNode = {
                 AutoRecoveryOk: {
                     tag: "Machine_00254.RobSts.AutoRecoveryOk",
                 },
+                AvgModulatedRobotSpeed: {
+                    tag: "Machine_00254.RobSts.AvgModulatedRobotSpeed",
+                },
                 ExtruderIsEmpty: {
                     tag: "Machine_00254.RobSts.ExtruderIsEmpty",
                 },
@@ -13103,6 +13106,9 @@ export const machineTags: MachineTagNode = {
                 },
                 ModulatedRobotSpeed_mmPerSec: {
                     tag: "Machine_00254.RobSts.ModulatedRobotSpeed_mmPerSec",
+                },
+                ModulatedSyringeSpeed_mmPerSec: {
+                    tag: "Machine_00254.RobSts.ModulatedSyringeSpeed_mmPerSec",
                 },
                 NominalRobotSpeed_mmPerSec: {
                     tag: "Machine_00254.RobSts.NominalRobotSpeed_mmPerSec",
@@ -13148,6 +13154,12 @@ export const machineTags: MachineTagNode = {
         ScreenerCfg: {
             tag: "Machine_00254.ScreenerCfg",
             children: {
+                BleedingTorqueThreshold_PERC: {
+                    tag: "Machine_00254.ScreenerCfg.BleedingTorqueThreshold_PERC",
+                },
+                BleedingTorqueThresholdDurationMs: {
+                    tag: "Machine_00254.ScreenerCfg.BleedingTorqueThresholdDurationMs",
+                },
                 PistonBleedSpeed_inPerSec: {
                     tag: "Machine_00254.ScreenerCfg.PistonBleedSpeed_inPerSec",
                 },

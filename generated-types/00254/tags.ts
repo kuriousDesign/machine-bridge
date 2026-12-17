@@ -5593,6 +5593,9 @@ export const machineTags: MachineTagNode = {
                 syringeIsRunning: {
                     tag: "Machine_00254.ExtruderSts.syringeIsRunning",
                 },
+                SyringeMotorEcatIsEnabled: {
+                    tag: "Machine_00254.ExtruderSts.SyringeMotorEcatIsEnabled",
+                },
             } as const,
         },
         GripCfg: {
@@ -12630,6 +12633,12 @@ export const machineTags: MachineTagNode = {
                 DelayDistanceNewLineBeginMm: {
                     tag: "Machine_00254.RobCfg.DelayDistanceNewLineBeginMm",
                 },
+                GoodSlackErrorVelocityDegPerSec: {
+                    tag: "Machine_00254.RobCfg.GoodSlackErrorVelocityDegPerSec",
+                },
+                GoodSlackTolDeg: {
+                    tag: "Machine_00254.RobCfg.GoodSlackTolDeg",
+                },
                 MaxRobotExtrudeSpeed_mmPerSec: {
                     tag: "Machine_00254.RobCfg.MaxRobotExtrudeSpeed_mmPerSec",
                 },
@@ -13077,8 +13086,8 @@ export const machineTags: MachineTagNode = {
                 AutoRecoveryOk: {
                     tag: "Machine_00254.RobSts.AutoRecoveryOk",
                 },
-                AvgModulatedRobotSpeed: {
-                    tag: "Machine_00254.RobSts.AvgModulatedRobotSpeed",
+                AvgGoodSlackModulatedRobotSpeed_mmPerSec: {
+                    tag: "Machine_00254.RobSts.AvgGoodSlackModulatedRobotSpeed_mmPerSec",
                 },
                 ExtruderIsEmpty: {
                     tag: "Machine_00254.RobSts.ExtruderIsEmpty",

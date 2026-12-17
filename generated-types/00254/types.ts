@@ -5,7 +5,7 @@
 export const machineTypeSource = {
     "controllerName": "CODESYS Control for Linux SL",
     "endpoint": "opc.tcp://127.0.0.1:4840",
-    "generatedAt": "2026-12-14T15:04:36.576Z",
+    "generatedAt": "2026-12-17T13:36:18.165Z",
     "rootNodeId": "ns=4;s=|var|CODESYS Control for Linux SL.Application.Machine_00254",
     "rootTag": "Machine_00254"
 } as const;
@@ -1473,6 +1473,7 @@ export enum ExtruderMethods {
     START_HEATER = 1,
     STOP_HEATER = 2,
     SET_COGNEX_NOZZLE_CENTERPOINT = 3,
+    SET_SYRINGE_ETHERCAT = 4,
 }
 export enum ExtruderTasks {
     NONE = 0,
@@ -1501,6 +1502,7 @@ export interface ExtruderSts {
     slackFilterIsStable: boolean;
     slackIsValid: boolean;
     syringeIsRunning: boolean;
+    syringeMotorEcatIsEnabled: boolean;
 }
 export interface HmiCfg {
     hasMultipleKiosks: boolean;
@@ -1795,6 +1797,8 @@ export interface DeviceInput {
 }
 export interface RobCfg {
     delayDistanceNewLineBeginMm: number;
+    goodSlackErrorVelocityDegPerSec: number;
+    goodSlackTolDeg: number;
     maxRobotExtrudeSpeed_mmPerSec: number;
     minRobotExtrudeSpeed_mmPerSec: number;
     prePurgeTime_ms: number;
@@ -1881,7 +1885,7 @@ export interface RobSts {
     actualZone: RobZones;
     autoRecoveryNeeded: boolean;
     autoRecoveryOk: boolean;
-    avgModulatedRobotSpeed: number;
+    avgGoodSlackModulatedRobotSpeed_mmPerSec: number;
     extruderIsEmpty: boolean;
     extruderIsPrimed: boolean;
     extruderRemainingMaterial_PERC: number;
